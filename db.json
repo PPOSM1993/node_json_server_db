@@ -1,0 +1,36 @@
+{
+    "profesores": [
+        {
+            "nombre" : "Pedro",
+            "apellido": "Osorio",
+            "materias": [
+                {
+                    "nombre": "Node JS desde Cero"
+                },
+                {
+                    "nombre": "React JS desde Cero"
+                },
+                {
+                    "nombre": "Angular desde Cero"
+                }
+            ],
+            "alumnos": [
+                {
+                    "nombre": "Loco",
+                    "apellido": "Pepe",
+                    "promedio": "4.0"
+                },
+                {
+                    "nombre": "Matorral",
+                    "apellido": "De Cejas",
+                    "promedio": "3.94"
+                },
+                {
+                    "nombre": "Eduardo Guillermo",
+                    "apellido": "Bonvallet Godoy",
+                    "promedio": "7.0"
+                }
+            ]
+        }
+    ]
+}
